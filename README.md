@@ -33,14 +33,6 @@ Sistema web em desenvolvimento para gerenciamento de veículos e controle de con
 
 **Status:** Em desenvolvimento.
 
-### 💰 Lucraê
-
-Projeto acadêmico de desenvolvimento de uma aplicação web para gerenciamento financeiro.
-
-- Desenvolvimento de interface web.
-- Aplicação de conceitos de desenvolvimento front-end.
-- Prática de organização e desenvolvimento colaborativo.
-
 ## 📚 Atualmente
 
 🌱 Aprofundando meus conhecimentos em C#, ASP.NET Core MVC, bancos de dados relacionais e desenvolvimento de software.
